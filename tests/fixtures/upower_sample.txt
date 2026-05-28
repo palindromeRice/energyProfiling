@@ -1,0 +1,2 @@
+energy:          45.00 Wh
+energy-rate:      8.50 W

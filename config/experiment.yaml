@@ -1,0 +1,4 @@
+modes: idle,hotspot,video
+duration: 300
+repeats: 1
+output_dir: output
