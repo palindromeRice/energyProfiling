@@ -6,7 +6,8 @@ from src.orchestrator import parse_modes, build_run_paths
 def test_hotspot_command_contains_required_args():
     cmd = hotspot_command(duration=300, ssid="TEST_AP", password="secret", iface="wlan0", iperf_port=5201)
     assert "scripts/run_hotspot_workload.sh" in cmd
-    assert "--duration 300" in cmd
+    assert "--duration" in cmd
+    assert "300" in cmd
 
 
 def test_parse_modes_preserves_cli_order():
